@@ -1,0 +1,14 @@
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\bin\Debug\net9.0\SysProjekat1.exe
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\bin\Debug\net9.0\SysProjekat1.deps.json
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\bin\Debug\net9.0\SysProjekat1.runtimeconfig.json
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\bin\Debug\net9.0\SysProjekat1.dll
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\bin\Debug\net9.0\SysProjekat1.pdb
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.AssemblyInfoInputs.cache
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.AssemblyInfo.cs
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.csproj.CoreCompileInputs.cache
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.dll
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\refint\SysProjekat1.dll
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.pdb
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\SysProjekat1.genruntimeconfig.cache
+D:\Ilija\Faks\uni\III_GOD\VI\SysProg\proj\SysProjekat1\obj\Debug\net9.0\ref\SysProjekat1.dll
